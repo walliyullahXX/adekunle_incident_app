@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Feed</title>
+  </head>
+
+<body onload="loadIncidents()">
+  <h1>All Incidents</h1>
+
+  <h2>Filter Incidents</h2>
+<select id="categoryFilter" onchange="filterByCategory()">
+  <option value="">All Categories</option>
+  <option value="accident">Accident</option>
+  <option value="fighting">Fighting</option>
+  <option value="traffic">Traffic</option>
+</select>
+
+<div id="feed"></div>
+
+<div id="feed">
+ 
+</div>
+
+<a href="dashboard.html">Back</a>
+
+
+
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+
+  <script src="js/index.js"></script>
+
+  <script src="cordova.js"></script>
+  
+</body>
+</html>

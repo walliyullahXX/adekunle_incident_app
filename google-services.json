@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "164186320411",
+    "project_id": "incident-response-app-d33ff",
+    "storage_bucket": "incident-response-app-d33ff.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:164186320411:android:9ba847122df979756292be",
+        "android_client_info": {
+          "package_name": "org.apache.cordova.hellocordova"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTCp9RA8hmdZmWoTKgFR4wCaSy0ne4Q2M"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="msapplication-tap-highlight" content="no">
+    <meta name="viewport" content="initial-scale=1, width=device-width, viewport-fit=cover">
+    <meta name="color-scheme" content="light dark">
+    <link rel="stylesheet" href="css/index.css">
+    <title>Dashboard</title>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+  </head>
+
+
+<body >
+  <h1>Dashboard</h1>
+
+<h2>Add New Incident</h2>
+
+<div class="credentials">
+  <input type="text" id="title" placeholder="Your Title"> 
+  <textarea name="" id="description" placeholder="Description"></textarea>
+
+  <select name="category" id="category">
+    <option value="accident">Accident</option>
+    <option value="fighting">Fighting</option>
+    <option value="traffic">Traffic</option>
+    <option value="flood">Flood</option>
+  </select>
+
+  <input type="text" id="location" placeholder="Location will appear here" readonly>
+  <button onclick="getCurrentLocation()">Get My Current Location</button>
+
+  <input type="file" id="fileInput" accept="image/*" style="display:none">
+<img id="photoPreview" style="width:200px; display:none;">
+  <button onclick="takePicture()">Take Image with Camera</button><img id= "photoPreview" width="200">
+  
+
+
+
+  <button onclick="addIncident()">Submit</button>
+</div>
+
+<h2>Your Post</h2>
+<div id="myPosts">
+  <button onclick="deleteIncident('${doc.id}')" >Delete</button>
+
+</div>
+
+<a href="feed.html">View all Incidents</a>
+  
+
+  
+
+  
+
+  <script src="js/index.js"></script>
+  <script src="cordova.js"></script>
+  
+
+  
+</body>
+</html>
+
